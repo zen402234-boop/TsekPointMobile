@@ -7,9 +7,9 @@ class ScanResultViewer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // Dummy scan result data
-    final studentName = 'Juan Dela Cruz';
-    final score = 42;
-    final totalItems = 50;
+    const studentName = 'Juan Dela Cruz';
+    const score = 42;
+    const totalItems = 50;
 
     return Scaffold(
       appBar: AppBar(

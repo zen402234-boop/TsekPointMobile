@@ -1,3 +1,5 @@
+// ignore_for_file: deprecated_member_use
+
 import 'dart:io' show File;
 import 'dart:ui' as ui;
 import 'package:path_provider/path_provider.dart';
